@@ -1,0 +1,10 @@
+{
+  "name": "ecosystem-observatory",
+  "version": "1.0.0",
+  "description": "Public Ecosystem Observatory & Intelligence Leaderboard for AI Agents",
+  "main": "src/worker.mjs",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
